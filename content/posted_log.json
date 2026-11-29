@@ -882,5 +882,11 @@
   "2026-11-28_story_2": {
     "posted_at": "2026-11-28T21:31:23",
     "posting_error": "comando falhou (exit 1): ['bash', '/home/runner/work/toptop-pizzaria-automacao/toptop-pizzaria-automacao/scripts/post_story_all.sh', '/home/runner/gdrive/Agência BEEF MTK/Clientes /TopTop Pizzaria /Storie/AGENTE - STORIES/A31041D2-EB2A-4B8D-B1F1-0C541018E0EA.jpg']"
+  },
+  "2026-11-29_story_1": {
+    "posted_at": "2026-11-29T19:31:16",
+    "category": "salgada",
+    "type": "video",
+    "path": "/home/runner/gdrive/Agência BEEF MTK/Clientes /TopTop Pizzaria /Storie/AGENTE - STORIES/127.mp4"
   }
 }
