@@ -1134,5 +1134,9 @@
     "category": "salgada",
     "type": "video",
     "path": "/home/runner/gdrive/Agência BEEF MTK/Clientes /TopTop Pizzaria /Storie/AGENTE - STORIES/42fe682ecba1404e8c512e71bc0dccf2.mov"
+  },
+  "2026-12-28_story": {
+    "posted_at": "2026-12-28T20:01:44",
+    "posting_error": "comando falhou (exit 1): ['bash', '/home/runner/work/toptop-pizzaria-automacao/toptop-pizzaria-automacao/scripts/post_story_all.sh', '/home/runner/gdrive/Agência BEEF MTK/Clientes /TopTop Pizzaria /Storie/AGENTE - STORIES/A45BA167-E794-4D32-9AFA-790A09ACF397.jpg']"
   }
 }
