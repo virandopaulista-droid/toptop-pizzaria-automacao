@@ -1138,5 +1138,11 @@
   "2026-12-28_story": {
     "posted_at": "2026-12-28T20:01:44",
     "posting_error": "comando falhou (exit 1): ['bash', '/home/runner/work/toptop-pizzaria-automacao/toptop-pizzaria-automacao/scripts/post_story_all.sh', '/home/runner/gdrive/Agência BEEF MTK/Clientes /TopTop Pizzaria /Storie/AGENTE - STORIES/A45BA167-E794-4D32-9AFA-790A09ACF397.jpg']"
+  },
+  "2026-12-29_story": {
+    "posted_at": "2026-12-29T20:02:11",
+    "category": "doce",
+    "type": "image",
+    "path": "/home/runner/gdrive/Agência BEEF MTK/Clientes /TopTop Pizzaria /Storie/AGENTE - STORIES/E0C04A7B-36F7-4025-ACE5-33A88612F9D8.jpg"
   }
 }
